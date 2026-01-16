@@ -1,0 +1,74 @@
+# Nextflow files
+.nextflow/
+.nextflow.log*
+work/
+results/
+*.html
+*.txt
+trace.txt
+timeline.html
+report.html
+dag.dot
+.nextflow.pid
+
+# Nextflow cache and temporary files
+.nextflow.cache/
+pipeline_info/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS thumbnails
+._*
+
+# macOS directories
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.directory
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.old
